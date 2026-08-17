@@ -1,0 +1,79 @@
+{
+  "manifest" : {
+    "allowedNetworkOrigins" : [
+
+    ],
+    "apiVersion" : {
+      "major" : 2,
+      "minor" : 0,
+      "preview" : 2
+    },
+    "contributions" : [
+      {
+        "configuration" : {
+          "title" : "Quick Capture"
+        },
+        "id" : "open-capture",
+        "kind" : "command",
+        "requiredGrants" : [
+          "command.register"
+        ]
+      },
+      {
+        "configuration" : {
+          "anchor" : "extensions",
+          "commandID" : "open-capture"
+        },
+        "id" : "open-capture-menu",
+        "kind" : "menu-item",
+        "requiredGrants" : [
+          "menu.register"
+        ]
+      },
+      {
+        "configuration" : {
+          "activationCommand" : "open-capture",
+          "adapter" : "declarative-content",
+          "contentOwner" : "extension-runtime",
+          "order" : "10",
+          "privacy" : "workspace-metadata",
+          "scope" : "application",
+          "slot" : "application.utility-window",
+          "systemImage" : "square.and.pencil",
+          "title" : "Quick Capture"
+        },
+        "id" : "capture-window",
+        "kind" : "surface",
+        "requiredGrants" : [
+          "surface.register"
+        ]
+      }
+    ],
+    "entryPoint" : "Sources/main.js",
+    "hostWarmupRequirements" : [
+
+    ],
+    "id" : "com.markdownql.quick-capture",
+    "license" : "MIT",
+    "minimumAppVersion" : "5.0.0",
+    "name" : "Quick Capture",
+    "publisher" : "MarkdownQL",
+    "requestedGrants" : [
+      "menu.register",
+      "command.register",
+      "surface.register",
+      "workspace.capture"
+    ],
+    "runtime" : "javascript",
+    "runtimeActivationPolicy" : "on-command",
+    "version" : "1.0.1"
+  },
+  "modulePaths" : [
+    "Sources/main.js"
+  ],
+  "resourcePaths" : [
+    "CHANGELOG.md",
+    "Evolution/change.json",
+    "Evolution/replay.json"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "events" : [
+    {
+      "kind" : "lifecycle",
+      "sequence" : 1,
+      "value" : "baseline-recorded"
+    }
+  ],
+  "extensionID" : "com.markdownql.quick-capture",
+  "extensionVersion" : "1.0.1",
+  "schemaVersion" : 1
+}
